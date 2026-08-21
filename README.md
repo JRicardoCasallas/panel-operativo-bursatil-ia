@@ -51,3 +51,8 @@ El **Panel Operativo Pro** permite a los usuarios:
 1. **Requisitos:** Asegúrate de tener instalado Python y las librerías necesarias:
    ```bash
    pip install yfinance numpy google-genai
+   ---
+
+### 📚 Documentación Técnica
+Si deseas profundizar en la arquitectura, la lógica de cálculo y la integración con inteligencia artificial, puedes consultar la guía completa:
+* 👉 **[Descargar / Leer Guía Explicativa en PDF](./docs/guia_explicativa.pdf)**
