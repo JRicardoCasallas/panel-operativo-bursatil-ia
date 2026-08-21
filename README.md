@@ -3,6 +3,8 @@
 Este proyecto es una aplicación de escritorio desarrollada en Python que funciona como un **asistente de trading en tiempo real**. El sistema integra análisis técnico automatizado con inteligencia artificial para ayudar a los operadores a identificar oportunidades en el mercado bursátil.
 
 ## 🚀 ¿Para qué sirve este sistema?
+## 🖼️ Vista Previa de la Interfaz
+![Interfaz del Panel Operativo](./assets/panel.png)
 
 El **Panel Operativo Pro** permite a los usuarios:
 * **Analizar Activos en Tiempo Real:** Descarga automáticamente datos financieros actualizados utilizando `yfinance` para activos seleccionados (como SPY, QQQ, AAPL, Ecopetrol, etc.).
